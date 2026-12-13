@@ -32,7 +32,8 @@ export default function Navbar({ settings }: { settings: SiteSettings }) {
               alt="Logo đơn vị đào tạo liên kết Hải Vân"
               width={48}
               height={48}
-              className="h-[112%] w-full object-fill"
+              className="h-full w-full object-contain"
+              style={{ clipPath: 'inset(0 0 10% 0)' }}
             />
           </span>
           <div className="leading-tight">

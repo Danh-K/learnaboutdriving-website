@@ -204,7 +204,7 @@ export default async function HomePage() {
               </div>
               <div className="relative mx-auto mt-6 flex w-fit items-center gap-3 rounded-full border border-white/10 bg-white/[0.06] py-2 pl-2 pr-4 text-left">
                 <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-full border border-white/20 bg-white">
-                  <img src="/images/logo.jpg" alt="" width={40} height={40} className="h-[112%] w-full object-fill" />
+                  <img src="/images/logo.jpg" alt="" width={40} height={40} className="h-full w-full object-contain" style={{ clipPath: 'inset(0 0 10% 0)' }} />
                 </span>
                 <span>
                   <span className="block text-[10px] font-semibold uppercase tracking-[0.12em] text-slate-400">Đơn vị đào tạo kết nối</span>

@@ -21,7 +21,8 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
                 alt="Logo đơn vị đào tạo liên kết Hải Vân"
                 width={48}
                 height={48}
-                className="h-[112%] w-full object-fill"
+                className="h-full w-full object-contain"
+                style={{ clipPath: 'inset(0 0 10% 0)' }}
               />
             </span>
             <h2 className="text-lg font-extrabold text-white">{settings.displayName}</h2>

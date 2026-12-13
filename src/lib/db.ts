@@ -29,8 +29,25 @@ declare global {
 
 function getMongoConfig(): { uri: string; dbName: string } | null {
   const uri = process.env.MONGODB_URI?.trim();
-  const dbName = process.env.MONGODB_DB_NAME?.trim();
-  if (!uri || !dbName) return null;
+  if (!uri) {
+    if (process.env.VERCEL) {
+      throw new Error('MONGODB_URI must be configured in the Vercel environment.');
+    }
+    return null;
+  }
+
+  let uriDbName = '';
+  try {
+    uriDbName = decodeURIComponent(new URL(uri).pathname.replace(/^\/+|\/+$/g, ''));
+  } catch {
+    throw new Error('MONGODB_URI must be a valid MongoDB connection URI.');
+  }
+
+  const dbName = process.env.MONGODB_DB_NAME?.trim() || uriDbName;
+  if (!dbName) {
+    throw new Error('Set MONGODB_DB_NAME or include a database name in MONGODB_URI.');
+  }
+
   return { uri, dbName };
 }
 
