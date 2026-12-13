@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" fill="none">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgB)"/>
+  <circle cx="960" cy="140" r="240" fill="#F59E0B" fill-opacity="0.12"/>
+  <circle cx="180" cy="540" r="220" fill="#38BDF8" fill-opacity="0.1"/>
+  <path d="M220 460c30-80 120-145 260-145h220c130 0 230 65 270 145H220z" fill="#1E293B" stroke="#94A3B8" stroke-width="6"/>
+  <path d="M350 315l65-95h270l85 95H350z" fill="#334155" stroke="#CBD5E1" stroke-width="6"/>
+  <circle cx="370" cy="465" r="56" fill="#0F172A" stroke="#F59E0B" stroke-width="10"/>
+  <circle cx="810" cy="465" r="56" fill="#0F172A" stroke="#F59E0B" stroke-width="10"/>
+  <rect x="88" y="84" width="170" height="58" rx="14" fill="#F59E0B"/>
+  <text x="173" y="122" text-anchor="middle" fill="#0F172A" font-family="Arial, sans-serif" font-size="28" font-weight="bold">HẠNG B</text>
+  <text x="88" y="595" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="38" font-weight="bold">Học Lái Xe Ô Tô Hạng B – Đồng Nai</text>
+</svg>
